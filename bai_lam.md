@@ -1,7 +1,7 @@
 # Bài làm DevOps – ShopLite
 
 Họ tên: Phùng Văn Vượng
-Mã sinh viên: <Điền mã sinh viên>
+Mã sinh viên: 100832
 Lớp: HN-KS24-CNTT1
 Repository: https://github.com/phungvanvuong010626/HN-KS24-CNTT1_DevOps_DanhGiaNangLuc
 
